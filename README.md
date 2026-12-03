@@ -100,7 +100,7 @@ A collection of models and methods that predict functional genomic readouts dire
 - [gopher](https://github.com/shtoneyan/gopher): evaluation and interpretation of quantitative regulatory sequence models
 - [SEAM](https://github.com/evanseitz/seam-nn): attribution-based framework showing how mutations preserve, disrupt, or create regulatory mechanisms
 - [SHAP](https://github.com/shap/shap): unified framework for feature attribution
-- [SuPreMo](https://github.com/ketringjoni/SuPreMo): streamlines in silico perturbation of sequences through sequence-based predictive models, including Akita 3D genome disruption scores
+- [SuPreMo](https://github.com/ketringjoni/SuPreMo): generates variant-perturbed sequences, including structural variants, for in silico mutagenesis with sequence-based models, with Akita 3D genome disruption scores
 - [tangermeme](https://github.com/jmschrei/tangermeme): toolkit for attribution, marginalization, and motif analysis on sequence models
 - [TF-MoDISco](https://github.com/kundajelab/tfmodisco): discovers motifs from attribution scores
 - [tfmodisco-lite](https://github.com/jmschrei/tfmodisco-lite): faster, leaner reimplementation of TF-MoDISco
