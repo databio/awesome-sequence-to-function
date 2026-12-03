@@ -40,6 +40,7 @@ A collection of models and methods that predict functional genomic readouts dire
 - [scBasset](https://github.com/calico/scBasset): sequence-based modeling of single-cell chromatin accessibility
 - [scPrinter](https://github.com/buenrostrolab/scPrinter): multi-scale footprinting and TF binding inference from accessibility data
 - [Selene](https://github.com/FunctionLab/selene): PyTorch library for training and applying sequence models (DeepSEA successor framework)
+- [TransBind](https://github.com/jianlin-cheng/TransBind): predicts genome-wide TF binding from DNA sequence and TF protein embeddings, including zero-shot prediction for unseen TFs
 
 ## Splicing
 
@@ -99,6 +100,7 @@ A collection of models and methods that predict functional genomic readouts dire
 - [gopher](https://github.com/shtoneyan/gopher): evaluation and interpretation of quantitative regulatory sequence models
 - [SEAM](https://github.com/evanseitz/seam-nn): attribution-based framework showing how mutations preserve, disrupt, or create regulatory mechanisms
 - [SHAP](https://github.com/shap/shap): unified framework for feature attribution
+- [SuPreMo](https://github.com/ketringjoni/SuPreMo): generates variant-perturbed sequences, including structural variants, for in silico mutagenesis with sequence-based models, with Akita 3D genome disruption scores
 - [tangermeme](https://github.com/jmschrei/tangermeme): toolkit for attribution, marginalization, and motif analysis on sequence models
 - [TF-MoDISco](https://github.com/kundajelab/tfmodisco): discovers motifs from attribution scores
 - [tfmodisco-lite](https://github.com/jmschrei/tfmodisco-lite): faster, leaner reimplementation of TF-MoDISco
