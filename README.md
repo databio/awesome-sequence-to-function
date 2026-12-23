@@ -8,6 +8,7 @@ A collection of models and methods that predict functional genomic readouts dire
 - [AlphaGenome](https://github.com/google-deepmind/alphagenome): unified model predicting many regulatory modalities across 1 Mb of sequence at base resolution
 - [Basenji](https://github.com/calico/basenji): dilated convolutional model predicting CAGE and epigenomic tracks from sequence
 - [Borzoi](https://github.com/calico/borzoi): predicts RNA-seq coverage from sequence, including splicing and polyadenylation effects
+- [Corgi](https://github.com/ekinda/corgi): context-aware model predicting cell-type-specific expression and chromatin tracks from DNA sequence and trans-regulator expression
 - [Decima](https://github.com/Genentech/decima): single-cell resolution expression prediction from sequence
 - [Enformer](https://github.com/google-deepmind/deepmind-research/tree/master/enformer): transformer model extending the receptive field for gene expression prediction
 - [enformer-pytorch](https://github.com/lucidrains/enformer-pytorch): community PyTorch implementation with pretrained weights
@@ -146,3 +147,4 @@ A collection of models and methods that predict functional genomic readouts dire
 - [Leveraging genomic deep learning models for non-coding variant effect prediction](https://doi.org/10.48550/arxiv.2411.11158)
 - [Advancing regulatory variant effect prediction with AlphaGenome](https://doi.org/10.1038/s41586-025-10014-0)
 - [AlphaGenome, a Swiss-army knife for exploring non-coding DNA](https://doi.org/10.1016/j.tig.2025.11.007)
+- [Toward Interpretable and Generalizable AI in Regulatory Genomics](https://arxiv.org/abs/2602.01230): review of interpretability and evaluation practices for sequence-to-function models
