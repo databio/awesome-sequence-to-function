@@ -38,7 +38,7 @@ A collection of models and methods that predict functional genomic readouts dire
 - [gkmExplain](https://github.com/kundajelab/gkmexplain): efficient importance scores for gapped k-mer SVMs
 - [lsgkm](https://github.com/Dongwon-Lee/lsgkm): large-scale gapped k-mer SVM for regulatory sequence classification
 - [maxATAC](https://github.com/MiraldiLab/maxATAC): TF binding prediction from ATAC-seq signal and sequence
-- [R3LM](https://github.com/DuanYi516/R3LM): interpretable LLM-based regression predicting regulatory DNA activity, such as enhancer activity, from sequence
+- [R3LM](https://github.com/DuanYi516/R3LM): LLM-based reasoning-informed regression predicting enhancer activity from DNA sequence, with interpretable rationales
 - [scBasset](https://github.com/calico/scBasset): sequence-based modeling of single-cell chromatin accessibility
 - [scPrinter](https://github.com/buenrostrolab/scPrinter): multi-scale footprinting and TF binding inference from accessibility data
 - [Selene](https://github.com/FunctionLab/selene): PyTorch library for training and applying sequence models (DeepSEA successor framework)
