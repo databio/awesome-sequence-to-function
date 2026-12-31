@@ -48,6 +48,7 @@ A collection of models and methods that predict functional genomic readouts dire
 
 - [AbSplice](https://github.com/gagneurlab/absplice): predicts tissue-specific aberrant splicing from DNA sequence variants
 - [HELIX](https://github.com/gyjames/HELIX): predicts splice site strength and isoform usage from pre-mRNA sequence and RNA-binding protein expression
+- [minisplice](https://github.com/lh3/minisplice): small 1D-CNN that scores donor and acceptor splice sites from DNA sequence to improve spliced alignment with minimap2 and miniprot
 - [MMSplice / MTSplice](https://github.com/gagneurlab/MMSplice_MTSplice): modular models of splicing and tissue-specific splicing effects
 - [OpenSpliceAI](https://github.com/Kuanhao-Chao/OpenSpliceAI): PyTorch reimplementation of SpliceAI with retraining for other species and variant effect scoring
 - [Pangolin](https://github.com/tkzeng/Pangolin): splice site usage prediction across tissues and species
